@@ -1,0 +1,26 @@
+{
+  "manifest_version": 3,
+  "name": "Discord File Finder",
+  "version": "0.9.0",
+  "author": "SkyNox",
+  "minimum_chrome_version": "102",
+  "description": "Local scanner for finding attachments you sent on Discord.",
+  "permissions": [
+    "storage",
+    "unlimitedStorage",
+    "clipboardWrite"
+  ],
+  "host_permissions": [
+    "https://discord.com/*"
+  ],
+  "icons": { "16": "icons/icon16.png", "32": "icons/icon32.png", "48": "icons/icon48.png", "128": "icons/icon128.png" },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": { "16": "icons/icon16.png", "32": "icons/icon32.png" },
+    "default_title": "Discord File Finder"
+  },
+  "options_page": "library.html"
+}

@@ -1,0 +1,14 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="icon" type="image/png" href="icons/icon32.png"><style>
+:root{color-scheme:dark}*{box-sizing:border-box}body{margin:0;width:410px;background:radial-gradient(circle at 85% -10%,#5a2300 0,#20140d 28%,#0b0c0f 70%);color:#f7f7f8;font:13px Inter,system-ui,-apple-system,Segoe UI,sans-serif}main{padding:18px}
+.brand{display:flex;align-items:center;gap:10px}.mark{width:10px;height:34px;border-radius:20px;background:linear-gradient(180deg,#ff9a2f,#ff5a00);box-shadow:0 0 24px #ff6a0038}h1{font-size:18px;margin:0}.muted{color:#a8adb7;line-height:1.45}.count{font-size:32px;font-weight:850;margin:16px 0 2px;letter-spacing:-1px}.label{font-size:11px;color:#858b96;text-transform:uppercase;letter-spacing:.12em}
+input{width:100%;padding:12px;border:1px solid #343039;background:#111318;color:#fff;border-radius:10px;margin-top:14px;outline:none}input:focus{border-color:#ff7a18;box-shadow:0 0 0 3px #ff7a181a}
+button{width:100%;padding:12px;border:0;border-radius:10px;margin-top:9px;background:linear-gradient(135deg,#ff8a1f,#ff5a00);color:#fff;font-weight:800;cursor:pointer;box-shadow:0 8px 26px #ff5a001c}button:disabled{opacity:.55;cursor:not-allowed}.secondary{background:#191c22;box-shadow:none;border:1px solid #2d3038}.warning{margin-top:13px;padding:10px 11px;border:1px solid #56321a;background:#1c120c;border-radius:9px;color:#e8c7ad;line-height:1.4}#status{margin-top:10px;color:#c3c7cf;line-height:1.4;min-height:18px}
+</style></head><body><main>
+<div class="brand"><img class="sky-mark" src="sky.png" alt="" width="36" height="36" style="object-fit:contain"><div><h1>Discord File Finder</h1><div class="muted">Local attachment indexer · v0.9.0 · by SkyNox</div></div></div>
+<div class="count" id="count">—</div><div class="label">Indexed attachment records</div>
+<div class="warning">Read <b>SECURITY.md</b> before entering a Discord session token. The token is a powerful active account credential.</div>
+<input id="token" type="password" autocomplete="off" spellcheck="false" placeholder="Discord token — temporary">
+<button id="scan">OPEN SCAN SETUP</button>
+<button id="library" class="secondary">OPEN LIBRARY</button>
+<div id="status"></div>
+</main><script src="popup.js"></script></body></html>
